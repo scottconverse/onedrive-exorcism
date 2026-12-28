@@ -1,5 +1,7 @@
 # OneDrive Exorcism
 
+OneDrive Exorcism is an in-development playbook, skill and scripts for Windows users who need to remove OneDrive and repair redirected folders. [A Fork Commons project](https://forkcommons.org/everyday.html#in-development).
+
 **Removing OneDrive is the easy part. Undoing what it did to your folders is where
 everyone gets stuck — and on some machines your fix silently never reaches the registry
 at all.**
